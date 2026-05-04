@@ -1,0 +1,14 @@
+langchain
+langchain-community
+langchain-ollama
+langchain-text-splitters
+chromadb
+pypdf
+docx2txt
+fastapi
+uvicorn
+python-multipart
+pydantic
+ollama
+langchain-google-genai
+google-generativeai

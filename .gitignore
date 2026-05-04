@@ -1,0 +1,53 @@
+# Node modules
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# Dist / Build
+dist/
+build/
+
+# Vite
+.vite/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+ENV/
+env/
+.ipynb_checkpoints/
+
+# User Uploads (DO NOT PUSH SENSITIVE DOCUMENTS)
+src/backend/uploads/*
+models/uploads/*
+!src/backend/uploads/.gitkeep
+!models/uploads/.gitkeep
+
+# ChromaDB Vector Store (auto-generated, do not commit)
+models/chroma_db/
+
+# IDE files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+
+# Test artifacts (auto-generated screenshots)
+test_reports/*.png
+
+# Antigravity / Agentic Artifacts
+.gemini/
+.antigravity/
